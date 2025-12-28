@@ -1,0 +1,124 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #aaaad8;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.todo-container{
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(158, 10, 10, 0.1);
+    width: 400px;
+}
+
+h1{
+    text-align: center;
+    color: #333366;
+}
+
+/* input container */
+.input-container{
+    display: flex;
+    margin-top: 10px;
+}
+
+#todo-input{
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #333366;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* button styles */
+#add-btn{
+    padding: 10px 15px;
+    margin-left: 10px;
+    background-color: #333366;
+    color: white;
+    border: none;
+    border-radius: 5px; 
+    cursor:pointer;
+    font-size: 20px;
+}
+
+#add-btn:hover{
+    background-color: #77b119;
+}
+
+/* task list styles */
+#to-do-list{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* individual task item */
+li{
+    display:flex ;
+    justify-content: space-between;
+    align-items: center;        
+    padding: 10px;
+    background-color: #f0f0f0;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    transition:0.3s;
+}
+
+li.completed .task-text{
+    text-decoration: line-through;
+    color: rgb(9, 209, 42);
+}
+
+li:hover{
+    background-color: #e0e0e0;
+}
+
+.task-text{
+    flex: 1;
+    font-size: 18px;
+}
+
+.Complete-button, .delete-button{
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.Complete-button{
+    background-color: #4CAF50;
+}
+
+.delete-button{
+    background-color: #ff4d4d;
+}
+
+#clear-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #ff4d4d, #ff8080);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+#clear-btn:hover {
+    background: linear-gradient(135deg, #ff8080, #ff1a1a);
+    transform: translateY(-2px);
+}
+
